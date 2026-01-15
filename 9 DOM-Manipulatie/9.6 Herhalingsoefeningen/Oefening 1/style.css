@@ -1,0 +1,36 @@
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    background-color: #F7F9FC;
+}
+
+nav {
+    display: flex;
+    background-color: #1A2233;
+}
+
+nav * {
+    font-size: 16pt;
+    margin: 10px;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 18%;
+    margin: 5px;
+    padding: 10px 0;
+    border: #1A2233 2px solid;
+    color: #D8DEE9;
+    background-color: #25324B;
+}
+
